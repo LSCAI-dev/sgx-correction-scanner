@@ -1,5 +1,5 @@
-SGX Correction Scan — 2026-12-03 19:58 SGT (data: Yahoo/yfinance, delayed)
-US10Y 10-session change: -3bp
+SGX Correction Scan — 2026-12-05 02:18 SGT (data: Yahoo/yfinance, delayed)
+US10Y 10-session change: -4bp
 
 [GREEN] DBS 66.65  score 2/12
   RSI 31.7 | MACD hist 0.126 | CMF -0.06 | 20SMA 68.05
