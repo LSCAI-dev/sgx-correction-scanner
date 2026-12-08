@@ -1,4 +1,4 @@
-SGX Correction Scan — 2026-12-08 07:13 SGT (data: Yahoo/yfinance, delayed)
+SGX Correction Scan — 2026-12-09 05:32 SGT (data: Yahoo/yfinance, delayed)
 US10Y 10-session change: +9bp
 
 [GREEN] DBS 65.8  score 2/12
