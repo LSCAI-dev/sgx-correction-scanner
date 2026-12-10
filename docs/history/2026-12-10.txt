@@ -1,0 +1,23 @@
+SGX Correction Scan — 2026-12-10 08:18 SGT (data: Yahoo/yfinance, delayed)
+US10Y 10-session change: +3bp
+
+[AMBER] UOB 35.18  score 4/12
+  RSI 28.0 | MACD hist 0.125 | CMF -0.395 | 20SMA 36.17
+  40d high 42.0 | neckline (20d low) 35.09 | ATR 0.58
+  signals: DIST_DAYS, LOWER_HIGH, BELOW_20, HA_BEAR
+  RE-ENTRY watching (1/5): WASHED_OUT
+
+[GREEN] DBS 64.87  score 2/12
+  RSI 24.3 | MACD hist 0.112 | CMF -0.202 | 20SMA 67.09
+  40d high 74.65 | neckline (20d low) 64.4 | ATR 0.99
+  signals: BELOW_20, HA_BEAR
+  RE-ENTRY watching (1/5): WASHED_OUT
+
+[GREEN] OCBC 26.06  score 2/12
+  RSI 29.3 | MACD hist 0.005 | CMF -0.273 | 20SMA 27.17
+  40d high 29.34 | neckline (20d low) 26.16 | ATR 0.52
+  signals: BELOW_20, HA_BEAR
+  RE-ENTRY watching (1/5): WASHED_OUT
+
+GREEN 0-2 hold | AMBER 3-4 tighten stops | RED 5+ reduce | BREAK act on plan.
+Verify on broker terminal before acting.
