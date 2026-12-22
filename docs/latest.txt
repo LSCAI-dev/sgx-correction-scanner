@@ -1,23 +1,23 @@
-SGX Correction Scan — 2026-12-22 03:23 SGT (data: Yahoo/yfinance, delayed)
+SGX Correction Scan — 2026-12-23 01:09 SGT (data: Yahoo/yfinance, delayed)
 US10Y 10-session change: +1bp
 
-[RED] DBS 59.3  score 5/12
-  RSI 14.1 | MACD hist -0.416 | CMF -0.205 | 20SMA 64.42
-  40d high 74.44 | neckline (20d low) 58.9 | ATR 1.22
-  signals: MACD_NEG, DIST_DAYS, BELOW_20, HA_BEAR, SECTOR
-  RE-ENTRY watching (1/5): WASHED_OUT
-
-[RED] UOB 33.51  score 5/12
-  RSI 29.1 | MACD hist -0.053 | CMF -0.369 | 20SMA 35.08
-  40d high 41.59 | neckline (20d low) 33.05 | ATR 0.74
+[RED] UOB 34.0  score 5/12
+  RSI 35.2 | MACD hist -0.006 | CMF -0.389 | 20SMA 35.02
+  40d high 41.54 | neckline (20d low) 33.05 | ATR 0.73
   signals: MACD_NEG, DIST_DAYS, LOWER_HIGH, BELOW_20, SECTOR
+  RE-ENTRY watching (2/5): WASHED_OUT, MACD_TURN
+
+[AMBER] DBS 60.61  score 4/12
+  RSI 25.9 | MACD hist -0.31 | CMF -0.196 | 20SMA 64.16
+  40d high 74.21 | neckline (20d low) 58.9 | ATR 1.24
+  signals: MACD_NEG, DIST_DAYS, BELOW_20, SECTOR
   RE-ENTRY watching (1/5): WASHED_OUT
 
-[AMBER] OCBC 24.34  score 4/12
-  RSI 25.2 | MACD hist -0.146 | CMF -0.275 | 20SMA 26.01
-  40d high 29.34 | neckline (20d low) 24.11 | ATR 0.56
-  signals: MACD_NEG, BELOW_20, HA_BEAR, SECTOR
-  RE-ENTRY watching (1/5): WASHED_OUT
+[AMBER] OCBC 24.66  score 3/12
+  RSI 30.8 | MACD hist -0.103 | CMF -0.328 | 20SMA 25.92
+  40d high 29.34 | neckline (20d low) 24.11 | ATR 0.57
+  signals: MACD_NEG, BELOW_20, SECTOR
+  RE-ENTRY watching (2/5): WASHED_OUT, MACD_TURN
 
 GREEN 0-2 hold | AMBER 3-4 tighten stops | RED 5+ reduce | BREAK act on plan.
 Verify on broker terminal before acting.
