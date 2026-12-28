@@ -1,5 +1,5 @@
-SGX Correction Scan — 2026-12-26 00:48 SGT (data: Yahoo/yfinance, delayed)
-US10Y 10-session change: +10bp
+SGX Correction Scan — 2026-12-29 04:16 SGT (data: Yahoo/yfinance, delayed)
+US10Y 10-session change: +15bp
 
 [AMBER] UOB 34.14  score 3/12
   RSI 38.2 | MACD hist 0.099 | CMF -0.343 | 20SMA 34.82
