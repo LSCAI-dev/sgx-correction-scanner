@@ -1,21 +1,21 @@
-SGX Correction Scan — 2026-12-29 04:16 SGT (data: Yahoo/yfinance, delayed)
-US10Y 10-session change: +15bp
+SGX Correction Scan — 2026-12-30 01:29 SGT (data: Yahoo/yfinance, delayed)
+US10Y 10-session change: +20bp
 
-[AMBER] UOB 34.14  score 3/12
-  RSI 38.2 | MACD hist 0.099 | CMF -0.343 | 20SMA 34.82
-  40d high 41.5 | neckline (20d low) 33.05 | ATR 0.73
+[AMBER] UOB 34.16  score 3/12
+  RSI 38.4 | MACD hist 0.129 | CMF -0.376 | 20SMA 34.74
+  40d high 41.37 | neckline (20d low) 33.05 | ATR 0.7
   signals: DIST_DAYS, LOWER_HIGH, BELOW_20
-  RE-ENTRY watching (3/5): WASHED_OUT, MACD_TURN, HIGHER_LOW
+  RE-ENTRY CONFIRMED (4/5): WASHED_OUT, MACD_TURN, HA_GREEN2, HIGHER_LOW
 
-[GREEN] DBS 61.13  score 2/12
-  RSI 31.0 | MACD hist 0.014 | CMF -0.177 | 20SMA 63.41
-  40d high 73.8 | neckline (20d low) 58.9 | ATR 1.27
+[GREEN] DBS 61.31  score 2/12
+  RSI 32.5 | MACD hist 0.118 | CMF -0.218 | 20SMA 63.17
+  40d high 73.13 | neckline (20d low) 58.9 | ATR 1.26
   signals: DIST_DAYS, BELOW_20
   RE-ENTRY CONFIRMED (4/5): WASHED_OUT, MACD_TURN, HA_GREEN2, HIGHER_LOW
 
-[GREEN] OCBC 24.86  score 2/12
-  RSI 34.5 | MACD hist 0.021 | CMF -0.267 | 20SMA 25.66
-  40d high 29.34 | neckline (20d low) 24.11 | ATR 0.54
+[GREEN] OCBC 24.85  score 2/12
+  RSI 34.4 | MACD hist 0.053 | CMF -0.301 | 20SMA 25.56
+  40d high 29.29 | neckline (20d low) 24.11 | ATR 0.51
   signals: LOWER_HIGH, BELOW_20
   RE-ENTRY CONFIRMED (4/5): WASHED_OUT, MACD_TURN, HA_GREEN2, HIGHER_LOW
 
