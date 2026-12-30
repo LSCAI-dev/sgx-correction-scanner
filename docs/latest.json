@@ -1,15 +1,15 @@
 [
   {
-    "date": "2026-12-28",
-    "close": 34.16,
-    "rsi": 38.4,
-    "macd": -0.874,
-    "hist": 0.129,
-    "cmf": -0.376,
-    "sma20": 34.74,
-    "atr": 0.7,
-    "hi40": 41.37,
-    "low20": 33.05,
+    "date": "2026-12-29",
+    "close": 62.17,
+    "rsi": 39.6,
+    "macd": -1.898,
+    "hist": 0.251,
+    "cmf": -0.13,
+    "sma20": 62.96,
+    "atr": 1.23,
+    "hi40": 71.71,
+    "low20": 58.9,
     "dist_days": 3,
     "flags": {
       "RSI_DIV": false,
@@ -18,11 +18,53 @@
       "OBV_DIV": false,
       "CMF_NEG": false,
       "DIST_DAYS": true,
+      "LOWER_HIGH": false,
+      "BELOW_20": true,
+      "HA_BEAR": false,
+      "SECTOR": false,
+      "YIELD_UP": true,
+      "EARNINGS": false
+    },
+    "hard": {
+      "BREAKDOWN": false,
+      "GAP_DOWN": false
+    },
+    "reentry": {
+      "WASHED_OUT": true,
+      "RSI_RECOVER": false,
+      "MACD_TURN": true,
+      "HA_GREEN2": true,
+      "HIGHER_LOW": true
+    },
+    "ticker": "D05.SI",
+    "name": "DBS",
+    "score": 3,
+    "level": "AMBER"
+  },
+  {
+    "date": "2026-12-29",
+    "close": 34.57,
+    "rsi": 43.7,
+    "macd": -0.783,
+    "hist": 0.177,
+    "cmf": -0.303,
+    "sma20": 34.68,
+    "atr": 0.7,
+    "hi40": 40.66,
+    "low20": 33.05,
+    "dist_days": 2,
+    "flags": {
+      "RSI_DIV": false,
+      "MACD_FADE": false,
+      "MACD_NEG": false,
+      "OBV_DIV": false,
+      "CMF_NEG": false,
+      "DIST_DAYS": false,
       "LOWER_HIGH": true,
       "BELOW_20": true,
       "HA_BEAR": false,
       "SECTOR": false,
-      "YIELD_UP": false,
+      "YIELD_UP": true,
       "EARNINGS": false
     },
     "hard": {
@@ -42,57 +84,15 @@
     "level": "AMBER"
   },
   {
-    "date": "2026-12-28",
-    "close": 61.31,
-    "rsi": 32.5,
-    "macd": -2.095,
-    "hist": 0.118,
-    "cmf": -0.218,
-    "sma20": 63.17,
-    "atr": 1.26,
-    "hi40": 73.13,
-    "low20": 58.9,
-    "dist_days": 3,
-    "flags": {
-      "RSI_DIV": false,
-      "MACD_FADE": false,
-      "MACD_NEG": false,
-      "OBV_DIV": false,
-      "CMF_NEG": false,
-      "DIST_DAYS": true,
-      "LOWER_HIGH": false,
-      "BELOW_20": true,
-      "HA_BEAR": false,
-      "SECTOR": false,
-      "YIELD_UP": false,
-      "EARNINGS": false
-    },
-    "hard": {
-      "BREAKDOWN": false,
-      "GAP_DOWN": false
-    },
-    "reentry": {
-      "WASHED_OUT": true,
-      "RSI_RECOVER": false,
-      "MACD_TURN": true,
-      "HA_GREEN2": true,
-      "HIGHER_LOW": true
-    },
-    "ticker": "D05.SI",
-    "name": "DBS",
-    "score": 2,
-    "level": "GREEN"
-  },
-  {
-    "date": "2026-12-28",
-    "close": 24.85,
-    "rsi": 34.4,
-    "macd": -0.766,
-    "hist": 0.053,
-    "cmf": -0.301,
-    "sma20": 25.56,
-    "atr": 0.51,
-    "hi40": 29.29,
+    "date": "2026-12-29",
+    "close": 25.17,
+    "rsi": 40.5,
+    "macd": -0.696,
+    "hist": 0.098,
+    "cmf": -0.25,
+    "sma20": 25.47,
+    "atr": 0.52,
+    "hi40": 28.82,
     "low20": 24.11,
     "dist_days": 1,
     "flags": {
@@ -106,7 +106,7 @@
       "BELOW_20": true,
       "HA_BEAR": false,
       "SECTOR": false,
-      "YIELD_UP": false,
+      "YIELD_UP": true,
       "EARNINGS": false
     },
     "hard": {
@@ -122,7 +122,7 @@
     },
     "ticker": "O39.SI",
     "name": "OCBC",
-    "score": 2,
-    "level": "GREEN"
+    "score": 3,
+    "level": "AMBER"
   }
 ]
