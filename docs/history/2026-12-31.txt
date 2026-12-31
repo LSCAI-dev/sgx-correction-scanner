@@ -1,0 +1,23 @@
+SGX Correction Scan — 2027-01-01 01:28 SGT (data: Yahoo/yfinance, delayed)
+US10Y 10-session change: +29bp
+
+[AMBER] DBS 61.72  score 3/12
+  RSI 37.4 | MACD hist 0.313 | CMF -0.117 | 20SMA 62.72
+  40d high 71.2 | neckline (20d low) 58.9 | ATR 1.2
+  signals: DIST_DAYS, BELOW_20, YIELD_UP
+  RE-ENTRY CONFIRMED (4/5): WASHED_OUT, MACD_TURN, HA_GREEN2, HIGHER_LOW
+
+[AMBER] UOB 34.29  score 3/12
+  RSI 41.1 | MACD hist 0.188 | CMF -0.288 | 20SMA 34.59
+  40d high 40.46 | neckline (20d low) 33.05 | ATR 0.7
+  signals: LOWER_HIGH, BELOW_20, YIELD_UP
+  RE-ENTRY CONFIRMED (4/5): WASHED_OUT, MACD_TURN, HA_GREEN2, HIGHER_LOW
+
+[AMBER] OCBC 24.86  score 3/12
+  RSI 36.9 | MACD hist 0.108 | CMF -0.266 | 20SMA 25.37
+  40d high 28.82 | neckline (20d low) 24.11 | ATR 0.49
+  signals: LOWER_HIGH, BELOW_20, YIELD_UP
+  RE-ENTRY CONFIRMED (4/5): WASHED_OUT, MACD_TURN, HA_GREEN2, HIGHER_LOW
+
+GREEN 0-2 hold | AMBER 3-4 tighten stops | RED 5+ reduce | BREAK act on plan.
+Verify on broker terminal before acting.
